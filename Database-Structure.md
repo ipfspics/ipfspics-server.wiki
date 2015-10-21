@@ -1,3 +1,5 @@
+
+***
 File hash database :
 +------------+-------------+------+-----+---------+-------+
 | Field      | Type        | Null | Key | Default | Extra |
@@ -20,3 +22,5 @@ Votes/reports database
 | ip        | varchar(45) | NO   |     | NULL    |       |
 | timestamp | int(64)     | NO   |     | NULL    |       |
 +-----------+-------------+------+-----+---------+-------+
+
+***
