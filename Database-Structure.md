@@ -1,10 +1,15 @@
 
 ***
 File hash database :
+
 +------------+-------------+------+-----+---------+-------+
+
 | Field      | Type        | Null | Key | Default | Extra |
+
 +------------+-------------+------+-----+---------+-------+
+
 | hash       | varchar(46) | YES  |     | NULL    |       |
+
 | type       | varchar(5)  | YES  |     | NULL    |       |
 | nsfw       | tinyint(1)  | YES  |     | 0       |       |
 | sfw        | tinyint(1)  | NO   |     | NULL    |       |
