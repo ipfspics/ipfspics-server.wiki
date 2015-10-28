@@ -2,7 +2,7 @@ This page is a work in progress.
 
 # Dependencies
 
-ipfs.pics has only been tested on a lamp stack. 
+ipfs.pics has only been tested on a lamp stack, on Ubuntu 14.04. 
 
 You'll need apache, php and MySQL:
 
@@ -44,13 +44,37 @@ You have to edit your apache config to allow rewrites in this directory:
 
 `sudo vim /etc/apache2/sites-available/000-default.conf`
 
+After your modifications, it should look like this:
+
+    <VirtualHost *:80>
+
+        ServerAdmin webmaster@localhost
+        DocumentRoot /var/www/html
+
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+
+         <Directory /var/www/html>
+                        Options Indexes FollowSymLinks MultiViews
+                        AllowOverride All
+                        Order allow,deny
+                        allow from all
+         </Directory>
+    </VirtualHost>
+
+
 If you have multiple projects on your server, you can use [multiple virtual hosts](https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts).
 
-//todo: configuring rewrite rules
 
 # Configuring the database
 
 # Running it
 
-//todo: talking about the supervise tool
+Make sure the ipfs daemon and the ipfs wrapper are running:
+
+`ipfs daemon`
+
+`nodejs server.js`
+
+For running ipfs in pruduction, we recommand using the [supervise](http://cr.yp.to/daemontools/supervise.html) tool from the package `daemontools`.
 
