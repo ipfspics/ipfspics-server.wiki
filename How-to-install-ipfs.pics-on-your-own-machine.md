@@ -6,7 +6,7 @@ You'll need apache, php and MySQL:
 
 `sudo apt-get install apache2`
 
-`sudo apt-get install php5 libapache2-mod-php5`
+`sudo apt-get install php5 libapache2-mod-php5 php5-curl`
 
 `sudo apt-get install mysql-server php5-mysql`
 
