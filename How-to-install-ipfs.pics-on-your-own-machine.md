@@ -1,5 +1,3 @@
-This page is a work in progress.
-
 # Dependencies
 
 ipfs.pics has only been tested on a lamp stack, on Ubuntu 14.04. 
@@ -18,7 +16,7 @@ You will need nodejs for now (soon to be deprecated):
 
 `sudo apt-get install nodejs`
 
-You'll also need to [install](http://ipfs.io/docs/install/) and [configure](http://ipfs.io/docs/getting-started/) ipfs.
+You'll also need to [install](http://ipfs.io/docs/install/) and [configure](http://ipfs.io/docs/getting-started/) ipfs. A reboot after those steps is recommended. 
 
 # Setting up
 
@@ -72,7 +70,7 @@ In the db folder, there should be 4 SQL files named ipfspics-DB_1 through 4. Run
 
 `cat ipfspics-DB_*.sql | mysql -u root -p`
 
-Then enter your root password, it will create the database and tables needed for your ipfs.pics server.
+Then enter your database's root password, it will create the database and tables needed for your ipfs.pics server.
 
 # Running it
 
@@ -82,5 +80,5 @@ Make sure the ipfs daemon and the ipfs wrapper are running:
 
 `nodejs server.js`
 
-For running ipfs in pruduction, we recommand using the [supervise](http://cr.yp.to/daemontools/supervise.html) tool from the package `daemontools`.
+For running ipfs in production, we recommand using the [supervise](http://cr.yp.to/daemontools/supervise.html) tool from the package `daemontools`.
 
