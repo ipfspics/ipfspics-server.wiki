@@ -66,7 +66,7 @@ If you have multiple projects on your server, you can use [multiple virtual host
 
 # Configuring the database
 
-In the db folder, there should be 4 SQL files named ipfspics-DB_1 through 4. Run the following command :
+In the db folder, there should be 5 SQL files named ipfspics-DB_1 through 5. Run the following command :
 
 `cat ipfspics-DB_*.sql | mysql -u root -p`
 
