@@ -82,3 +82,9 @@ Make sure the ipfs daemon and the ipfs wrapper are running:
 
 For running ipfs in production, we recommand using the [supervise](http://cr.yp.to/daemontools/supervise.html) tool from the package `daemontools`.
 
+# Creating upload folder
+
+For uploads to work, you must create a folder named "upload" in the root of project, to which the webserver has read and write permissions:
+
+`mkdir upload`
+`chown -R :_www upload && chmod -R g+rw upload`
