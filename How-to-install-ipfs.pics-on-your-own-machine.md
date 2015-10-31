@@ -47,12 +47,12 @@ After your modifications, it should look like this:
     <VirtualHost *:80>
 
         ServerAdmin webmaster@localhost
-        DocumentRoot /var/www/html
+        DocumentRoot /var/www/html/app
 
         ErrorLog ${APACHE_LOG_DIR}/error.log
         CustomLog ${APACHE_LOG_DIR}/access.log combined
 
-         <Directory /var/www/html>
+         <Directory /var/www/html/app>
                         Options Indexes FollowSymLinks MultiViews
                         AllowOverride All
                         Order allow,deny
