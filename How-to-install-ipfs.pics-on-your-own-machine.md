@@ -12,10 +12,6 @@ You'll need apache, php and MySQL:
 
 [This](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-14-04) is a detailed tutorial for this step.
 
-You will need nodejs for now (soon to be deprecated): 
-
-`sudo apt-get install nodejs`
-
 You'll also need to [install](http://ipfs.io/docs/install/) and [configure](http://ipfs.io/docs/getting-started/) ipfs. A reboot after those steps is recommended. 
 
 # Setting up
@@ -78,13 +74,4 @@ Make sure the ipfs daemon and the ipfs wrapper are running:
 
 `ipfs daemon`
 
-`nodejs server.js`
-
 For running ipfs in production, we recommand using the [supervise](http://cr.yp.to/daemontools/supervise.html) tool from the package `daemontools`.
-
-# Creating upload folder
-
-For uploads to work, you must create a folder named "upload" in the root of project, to which the webserver has read and write permissions:
-
-`mkdir upload`
-`chown -R :_www upload && chmod -R g+rw upload`
