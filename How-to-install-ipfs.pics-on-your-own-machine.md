@@ -64,7 +64,7 @@ If you have multiple projects on your server, you can use [multiple virtual host
 
 In the db folder, there should be 5 SQL files named ipfspics-DB_1 through 5. Run the following command :
 
-`cat ipfspics-DB_*.sql | mysql -u root -p`
+`cat ipfspics-DB.sql | mysql -u root -p`
 
 Then enter your database's root password, it will create the database and tables needed for your ipfs.pics server.
 
