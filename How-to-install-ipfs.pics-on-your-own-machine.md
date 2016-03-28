@@ -18,6 +18,10 @@ You'll also need to [install](http://ipfs.io/docs/install/) and [configure](http
 
 # Setting up
 
+If not installed, you can acquire git with:
+
+`sudo apt-get install git`
+
 Go to your web directory: 
 
 `cd /var/www/`
