@@ -28,7 +28,7 @@ Go to your web directory:
 
 You can then clone the repo
 
-`git clone git@github.com:ipfspics/server.git`
+`git clone git@github.com:ipfspics/ipfspics-server.git`
 
 If you only have ipfs.pics on your server, you can remove the default folder and rename the one you just cloned:
 
