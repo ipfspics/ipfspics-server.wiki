@@ -1,18 +1,14 @@
 # Dependencies
 
-ipfs.pics has only been tested on a lamp stack, on Ubuntu 14.04. 
+ipfs.pics is supported only on Ubuntu 16.04. 
 
 You'll need apache, php and MySQL:
 
 `sudo apt-get install apache2`
 
-We recommend php 7, which is not available by default in the Ubuntu 14.04 repo. [Here](https://www.digitalocean.com/community/tutorials/how-to-upgrade-to-php-7-on-ubuntu-14-04) is a tutorial to obtain it, but everything should work in php 5.6
-
 `sudo apt-get install php7.0 libapache2-mod-php7.0 php7.0-curl`
 
 `sudo apt-get install mysql-server php7.0-mysql`
-
-[This](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-14-04) is a detailed tutorial for this step.
 
 You'll also need to [install](http://ipfs.io/docs/install/) and [configure](http://ipfs.io/docs/getting-started/) ipfs. A reboot after those steps is recommended. 
 
