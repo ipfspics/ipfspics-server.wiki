@@ -6,7 +6,7 @@ You'll need apache, php and MySQL:
 
 `sudo apt-get install apache2`
 
-`sudo apt-get install php7.0 libapache2-mod-php7.0 php7.0-curl`
+`sudo apt-get install php7.0 libapache2-mod-php7.0 php7.0-curl composer`
 
 `sudo apt-get install mysql-server php7.0-mysql`
 
@@ -61,6 +61,11 @@ After your modifications, it should look like this:
 
 If you have multiple projects on your server, you can use [multiple virtual hosts](https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts).
 
+You need to install the dependencies with composer:
+
+`cd app`
+
+`composer install`
 
 # Configuring the database
 
