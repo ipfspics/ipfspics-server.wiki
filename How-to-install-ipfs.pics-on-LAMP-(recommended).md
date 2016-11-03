@@ -30,7 +30,7 @@ If you only have ipfs.pics on your server, you can remove the default folder and
 
 `rm html/ -R`
 
-`mv server html`
+`mv ipfspics-server html`
 
 You have to [activate mod_rewrite in apache](https://www.digitalocean.com/community/tutorials/how-to-set-up-mod_rewrite):
 
