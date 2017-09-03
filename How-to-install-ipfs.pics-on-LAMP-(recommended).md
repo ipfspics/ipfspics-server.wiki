@@ -81,4 +81,4 @@ Make sure the ipfs daemon and the ipfs wrapper are running:
 
 `ipfs daemon`
 
-For running ipfs in production, we recommand using the [supervise](http://cr.yp.to/daemontools/supervise.html) tool from the package `daemontools`.
+For running ipfs in production, we recommend using the [supervise](http://cr.yp.to/daemontools/supervise.html) tool from the package `daemontools`.
